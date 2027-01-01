@@ -1,8 +1,8 @@
-## Anvilfall Warhammer Credits -> yair @ Blockbench Workshop
+# Anvilfall Warhammer Credits -> yair @ Blockbench Workshop
 
 https://blockbenchworkshop.com/model/yair/anvilfall-warhammer
 
-# Changes Made
+## Changes Made
 
 Removed "J" from hammer plate.
 
