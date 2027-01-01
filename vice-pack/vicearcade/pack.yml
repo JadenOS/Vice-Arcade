@@ -1,0 +1,5 @@
+namespace: vicearcade
+enable: true
+description: Vice Arcade custom assets
+version: "1.0.0"
+author: Vice Arcade
