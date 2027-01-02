@@ -1,0 +1,6 @@
+items:
+  vicearcade:bloodspiller:
+    material: netherite_sword
+    data:
+      item_name: "<!i><#D4A65A>Bloodspiller"
+    model: vicearcade:item/bloodspiller
